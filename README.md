@@ -201,3 +201,5 @@ The source-ownership distribution model is informed by [shadcn/ui](https://githu
 ## License
 
 [MIT](LICENSE). Copyright 2026 Alvaro Villalba Perez.
+
+[References](REFERENCES.md) · [Sources](SOURCES.md) · [Evidence limits](GAPS.md)
