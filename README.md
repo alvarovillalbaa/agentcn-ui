@@ -4,6 +4,28 @@
 > **Project family:** [UI Libraries](https://github.com/alvarovillalbaa#ui-libraries) · **Area:** Agent interfaces
 <!-- project-family:end -->
 
+**Show the moment an agent needs help.** Follow an agent through a run and pick the right interface for the next decision.
+
+[Interactive example](docs/launch/index.html) · [Watch 30 seconds](docs/launch/demo.mp4) · [Five workflows](docs/launch/use-cases.md) · [Contribute](CONTRIBUTING.md) · [License](LICENSE)
+
+[![agentcn/ui offline example showing approve a change](docs/launch/preview.png)](docs/launch/demo.mp4)
+
+### Try the example
+
+Download [index.html](docs/launch/index.html) with **Download raw file** and open it locally. Select **Approve a change**, then set **Run view** to **Review**. A draft needs a review surface before delivery. Save the example as JSON to inspect the inputs and result. The film shows this standalone example. No login, installation or API key is required.
+
+This HTML exercise illustrates component choices. Explore the linked React demos to try the actual library.
+
+### Get started
+
+Install the published React package in your app. This exercise uses names from the original release. Check the version notes below before using source-only components.
+
+```sh
+npm install @alvarovillalbaa/agentcn-ui@0.1.0
+```
+
+## Project reference
+
 Last updated: 2026-11-07
 
 **Interfaces for apps that think.** An MIT-licensed React component library for AI-native apps: agent execution, human approvals, context, memory, artifacts, and evaluation.
